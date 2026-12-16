@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="tituloP">
+            <h1>Maquetacion de Asistente de IA</h1>
+        </div>
+        <nav class="nav botones">
+            <a href="#carta-1" class="btn">Vacio</a>
+            <a href="#carta-2" class="btn">cargando</a>
+            <a href="#carta-3" class="btn">Respuesta</a>
+            <a href="#carta-4" class="btn">Error</a>
+            <a href="#carta-5" class="btn">Asistente-Humano</a>
+        </nav>
+    </header>
+    <main>
+        <div class="cartas">
+            <div id="carta-1" class="carta">
+                <div class="cont">
+                    <section class="chat ">                        
+                        <span class="inicio">🧠  Asistente del clan</span>
+                        <p class="aviso">⚠️ Respuestas generadas con IA: pueden contener errores. Verifica los datos
+                            importantes.
+                        </p>
+                        <form>
+                            <label for="pregunta">Tu pregunta</label>
+                            <input id="pregunta" placeholder="Ej.: ¿qué hago antes de la sesión?">
+                            <button class="btn" type="submit">🧠 Enviar</button>
+                        </form>
+                    </section>
+
+                </div>
+            </div>
+            <div id="carta-2" class="carta">
+                <div class="cont">
+                    <section class="chat">
+                        <div class="mensaje usuario">Cuándo es la sesión de IA?</div>
+                        <div class="mensaje asistente">
+                            ⏳ Pensando ...
+                        </div>
+                        <form>
+                            <label for="pregunta">Tu pregunta</label>
+                            <input id="pregunta" placeholder="Ej.: ¿qué hago antes de la sesión?">
+                            <button class="btn" type="submit">🧠 Enviar</button>
+                        </form>
+
+                    </section>
+
+                </div>
+            </div>
+            <div id="carta-3" class="carta">
+                <div class="cont">
+                    <section class="chat">
+                        <div class="mensaje usuario">Cuándo es la sesión de IA?</div>
+                        <div class="mensaje asistente">
+                            Los martes, una hora con tu clan.
+                            <p class="fuente">Fuente: <a href="#">Calendario de la cohorte</a></p>
+                        </div>
+                        <form>
+                            <label for="pregunta">Tu pregunta</label>
+                            <input id="pregunta" placeholder="Ej.: ¿qué hago antes de la sesión?">
+                            <button class="btn" type="submit">🧠 Enviar</button>
+                        </form>
+
+                    </section>
+
+                </div>
+            </div>
+            <div id="carta-4" class="carta">
+                <div class="cont">
+                    <section class="chat">
+                        <div class="mensaje usuario">¿Cuál es mi nota del módulo?</div>
+                        <div class="mensaje asistente">
+                            ⏳ Pensando ...
+                            <div class="mensaje asistente error">No tengo acceso a las notas. Pregúntale a tu coach.
+                            </div>
+                        </div>
+                        <form>
+                            <label for="pregunta">Tu pregunta</label>
+                            <input id="pregunta" placeholder="Ej.: ¿qué hago antes de la sesión?">
+                            <button class="btn" type="submit">E🧠 Enviar</button>
+                        </form>
+
+                    </section>
+
+                </div>
+            </div>
+            <div id="carta-5" class="carta">
+                <div class="cont">
+                    <section class="chat">
+                        <div class="mensaje usuario">¿Cuándo es la sesión de IA?</div>
+                        <div class="mensaje asistente">
+                            Los martes, una hora con tu clan.
+                            <p class="fuente">Fuente: <a href="#">Calendario de la cohorte</a></p>
+                        </div>
+                        <div class="mensaje usuario">¿Cuál es mi nota del módulo?</div>
+                        <div class="mensaje asistente error">No tengo acceso a las notas. Pregúntale a tu coach.</div>
+                    </section>
+
+                    <form>
+                        <label for="pregunta">Tu pregunta</label>
+                        <input id="pregunta" placeholder="Ej.: ¿qué hago antes de la sesión?">
+                        <button class="btn" type="submit">🧠 Enviar</button>
+                    </form>
+
+                    <a class="humano" href="#">🙋 Hablar con un coach</a>
+
+                </div>
+            </div>
+
+        </div>
+        <div>
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>hola</th>
+                        <th>hola 2</th>
+                        <th>hola 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+</body>
+
+</html>
